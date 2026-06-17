@@ -1,0 +1,280 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>FoodieHub - Order Food Online</title>
+
+    <link rel="stylesheet"
+          href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css">
+
+    <link rel="stylesheet" href="project2.css">
+</head>
+<body>
+
+    <div class="loader">
+        <div class="spinner"></div>
+    </div>
+
+    <nav class="navbar">
+        <div class="logo">🍔 FoodieHub</div>
+
+        <ul class="nav-links">
+            <li><a href="#home">Home</a></li>
+            <li><a href="#menu">Menu</a></li>
+            <li><a href="#reviews">Reviews</a></li>
+            <li><a href="#contact">Contact</a></li>
+        </ul>
+
+        <div class="nav-icons">
+            <button id="darkModeBtn">
+                <i class="fas fa-moon"></i>
+            </button>
+
+            <button id="cartBtn">
+                <i class="fas fa-shopping-cart"></i>
+                <span id="cartCount">0</span>
+            </button>
+        </div>
+    </nav>
+
+    <section class="hero" id="home">
+        <div class="hero-content">
+            <h1>Delicious Food Delivered Fast 🚀</h1>
+            <p>Order your favourite meals anytime, anywhere.</p>
+
+            <div class="search-box">
+                <input type="text"
+                       id="searchInput"
+                       placeholder="Search food...">
+                <button>Search</button>
+            </div>
+
+            <a href="#menu">
+                <button class="hero-btn">
+                    Order Now
+                </button>
+            </a>
+        </div>
+    </section>
+
+    <section class="categories">
+        <h2>Popular Categories</h2>
+
+        <div class="category-container">
+            <button class="filter-btn active"
+                    data-category="all">
+                All
+            </button>
+
+            <button class="filter-btn"
+                    data-category="pizza">
+                Pizza
+            </button>
+
+            <button class="filter-btn"
+                    data-category="burger">
+                Burger
+            </button>
+
+            <button class="filter-btn"
+                    data-category="drinks">
+                Drinks
+            </button>
+
+            <button class="filter-btn"
+                    data-category="dessert">
+                Desserts
+            </button>
+        </div>
+    </section>
+
+    <section class="menu" id="menu">
+        <h2>Our Delicious Menu</h2>
+
+        <div class="food-container">
+
+            <div class="food-card" data-category="burger">
+                <img src="https://images.unsplash.com/photo-1568901346375-23c9450c58cd?w=500">
+
+                <div class="food-info">
+                    <h3>Cheese Burger</h3>
+                    <p>Loaded with cheese and crispy patty.</p>
+                    <h4>₹199</h4>
+
+                    <button class="add-cart"
+                            data-name="Cheese Burger"
+                            data-price="199">
+                        Add to Cart
+                    </button>
+                </div>
+            </div>
+
+            <div class="food-card" data-category="pizza">
+                <img src="https://images.unsplash.com/photo-1513104890138-7c749659a591?w=500">
+
+                <div class="food-info">
+                    <h3>Margherita Pizza</h3>
+                    <p>Cheesy and delicious Italian pizza.</p>
+                    <h4>₹349</h4>
+
+                    <button class="add-cart"
+                            data-name="Pizza"
+                            data-price="349">
+                        Add to Cart
+                    </button>
+                </div>
+            </div>
+
+            <div class="food-card" data-category="drinks">
+                <img src="https://images.unsplash.com/photo-1530373239216-42518e6b4063?fm=jpg&q=60&w=3000&auto=format&fit=crop&ixlib=rb-4.1.0&ixid=M3wxMjA3fDB8MHxzZWFyY2h8MTh8fGljZSUyMGNvZmZlZXxlbnwwfHwwfHx8MA%3D%3D">
+
+                <div class="food-info">
+                    <h3>Cold Coffee</h3>
+                    <p>Refreshing chilled coffee.</p>
+                    <h4>₹149</h4>
+
+                    <button class="add-cart"
+                            data-name="Cold Coffee"
+                            data-price="149">
+                        Add to Cart
+                    </button>
+                </div>
+            </div>
+
+            <div class="food-card" data-category="dessert">
+                <img src="https://images.unsplash.com/photo-1563805042-7684c019e1cb?w=500">
+
+                <div class="food-info">
+                    <h3>Chocolate Cake</h3>
+                    <p>Soft and creamy chocolate cake.</p>
+                    <h4>₹249</h4>
+
+                    <button class="add-cart"
+                            data-name="Chocolate Cake"
+                            data-price="249">
+                        Add to Cart
+                    </button>
+                </div>
+            </div>
+
+            <div class="food-card" data-category="burger">
+                <img src="https://images.unsplash.com/photo-1550547660-d9450f859349?w=500">
+
+                <div class="food-info">
+                    <h3>Double Burger</h3>
+                    <p>Double layered burger with cheese.</p>
+                    <h4>₹299</h4>
+
+                    <button class="add-cart"
+                            data-name="Double Burger"
+                            data-price="299">
+                        Add to Cart
+                    </button>
+                </div>
+            </div>
+
+            <div class="food-card" data-category="pizza">
+                <img src="https://images.unsplash.com/photo-1594007654729-407eedc4be65?w=500">
+
+                <div class="food-info">
+                    <h3>Veg Pizza</h3>
+                    <p>Fresh vegetables with mozzarella.</p>
+                    <h4>₹399</h4>
+
+                    <button class="add-cart"
+                            data-name="Veg Pizza"
+                            data-price="399">
+                        Add to Cart
+                    </button>
+                </div>
+            </div>
+
+        </div>
+    </section>
+
+    <div class="cart-sidebar" id="cartSidebar">
+        <h2>Your Cart</h2>
+
+        <div id="cartItems"></div>
+
+        <h3>Total: ₹<span id="totalPrice">0</span></h3>
+
+        <button class="checkout-btn">
+            Checkout
+        </button>
+    </div>
+
+    <section class="reviews" id="reviews">
+        <h2>Customer Reviews</h2>
+
+        <div class="review-container">
+
+            <div class="review-card">
+                ⭐⭐⭐⭐⭐
+                <p>Amazing food and quick delivery!</p>
+                <h4>- Aviral</h4>
+            </div>
+
+            <div class="review-card">
+                ⭐⭐⭐⭐⭐
+                <p>Best burgers in town.</p>
+                <h4>- Rahul</h4>
+            </div>
+
+            <div class="review-card">
+                ⭐⭐⭐⭐⭐
+                <p>Loved the pizza quality.</p>
+                <h4>- Priya</h4>
+            </div>
+
+        </div>
+    </section>
+
+    <section class="newsletter">
+        <h2>Get Latest Offers</h2>
+
+        <input type="email"
+               placeholder="Enter email">
+
+        <button>Subscribe</button>
+    </section>
+
+    <section class="contact" id="contact">
+        <h2>Contact Us</h2>
+
+        <form>
+            <input type="text"
+                   placeholder="Your Name">
+
+            <input type="email"
+                   placeholder="Email">
+
+            <textarea placeholder="Message"></textarea>
+
+            <button type="submit">
+                Send Message
+            </button>
+        </form>
+    </section>
+
+    <footer>
+        <p>© 2026 FoodieHub | Made with ❤️</p>
+
+        <div class="socials">
+            <i class="fab fa-facebook"></i>
+            <i class="fab fa-instagram"></i>
+            <i class="fab fa-twitter"></i>
+        </div>
+    </footer>
+
+    <button id="topBtn">↑</button>
+
+    <div id="toast">
+        Item Added to Cart
+    </div>
+
+    <script src="project2.js"></script>
+
+</body>
+</html>
